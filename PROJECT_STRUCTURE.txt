@@ -1,0 +1,17 @@
+Project root: process-priority-management/
+
+.gitignore
+README.md
+backend/app.py
+backend/process_manager.py
+backend/requirements.txt
+backend/scheduler.py
+frontend/index.html
+frontend/package.json
+frontend/src/App.jsx
+frontend/src/api.js
+frontend/src/main.jsx
+frontend/src/style.css
+frontend/vite.config.js
+run-kali.sh
+PROJECT_STRUCTURE.txt
